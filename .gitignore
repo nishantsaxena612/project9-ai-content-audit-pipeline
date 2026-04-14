@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+scraper_template.txt
+fix_scraper.py
+create_scraper.py
